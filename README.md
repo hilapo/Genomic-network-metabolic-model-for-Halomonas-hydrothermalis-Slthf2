@@ -1,0 +1,1 @@
+# Genomic-network-metabolic-model-for-Halomonas-hydrothermalis-Slthf2
